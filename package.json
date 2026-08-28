@@ -1,0 +1,48 @@
+{
+  "name": "ewelink-cli",
+  "version": "1.0.0",
+  "description": "Control eWeLink / Sonoff switches from the command line (cloud + LAN)",
+  "main": "ewelink.mjs",
+  "scripts": {
+    "start": "node ewelink.mjs",
+    "list": "node ewelink.mjs list"
+  },
+  "keywords": [
+    "ewelink",
+    "sonoff",
+    "cli",
+    "smart-home",
+    "iot",
+    "home-automation",
+    "lan",
+    "zeroconf"
+  ],
+  "author": "AnonNatt",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "bonjour-service": "^1.4.4",
+    "dotenv": "^17.4.2",
+    "ewelink-api-next": "^1.0.4"
+  },
+  "bin": {
+    "ewelink": "./ewelink.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "ewelink.mjs",
+    "README.md",
+    "LICENSE",
+    ".env.example"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AnonNattIV/eWelink-cli_remote.git"
+  },
+  "bugs": {
+    "url": "https://github.com/AnonNattIV/eWelink-cli_remote/issues"
+  },
+  "homepage": "https://github.com/AnonNattIV/eWelink-cli_remote#readme"
+}
